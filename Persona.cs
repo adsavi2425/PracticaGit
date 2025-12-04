@@ -9,10 +9,13 @@ namespace PracticaGit_Adria_Sanabria
     class Persona
     {
         public string Nom { get; set; }
+        public int Edat { get; set; }
 
-        public Persona(string nom)
+        public Persona(string nom, int edat)
         {
             Nom = nom;
+            Edat = edat;
         }
+
     }
 }
