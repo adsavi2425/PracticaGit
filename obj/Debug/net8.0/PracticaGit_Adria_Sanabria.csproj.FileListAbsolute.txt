@@ -1,0 +1,14 @@
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\bin\Debug\net8.0\PracticaGit_Adria_Sanabria.exe
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\bin\Debug\net8.0\PracticaGit_Adria_Sanabria.deps.json
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\bin\Debug\net8.0\PracticaGit_Adria_Sanabria.runtimeconfig.json
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\bin\Debug\net8.0\PracticaGit_Adria_Sanabria.dll
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\bin\Debug\net8.0\PracticaGit_Adria_Sanabria.pdb
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\PracticaGit_Adria_Sanabria.GeneratedMSBuildEditorConfig.editorconfig
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\PracticaGit_Adria_Sanabria.AssemblyInfoInputs.cache
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\PracticaGit_Adria_Sanabria.AssemblyInfo.cs
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\PracticaGit_Adria_Sanabria.csproj.CoreCompileInputs.cache
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\PracticaGit_Adria_Sanabria.dll
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\refint\PracticaGit_Adria_Sanabria.dll
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\PracticaGit_Adria_Sanabria.pdb
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\PracticaGit_Adria_Sanabria.genruntimeconfig.cache
+D:\Clot\DAM_1\cs\PracticaGit_Adria_Sanabria\PracticaGit_Adria_Sanabria\obj\Debug\net8.0\ref\PracticaGit_Adria_Sanabria.dll
